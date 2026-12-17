@@ -31,16 +31,16 @@
     "title": "Visit Vela complete site from PRD",
     "summary": "Design stock tourism destination site with filterable experiences, a day-by-day trip planner saved locally, a stay guide, and travel notes.",
     "status": "verified",
-    "revision": 1,
+    "revision": 2,
     "created_at": "2026-12-17T07:42:41.781779Z",
-    "sealed_at": "2026-12-17T07:42:41.781779Z"
+    "sealed_at": "2026-12-17T11:45:59.378748Z"
   },
   "project": {
     "name": "Visit Vela",
     "path": "w0039-visit-vela",
     "branch": "devv",
-    "commit": "a127e7b9974b31a9110201f634b740722bbf77c2",
-    "task_file": "tasks/002-implement-bespoke-service-site.md"
+    "commit": "6658be3932422d44e64240b7630c05f639ee5111",
+    "task_file": "tasks/003-professional-design-audit.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -80,7 +80,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -94,13 +94,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "fd24ea627c1951f2b96c6da910f87de15d4444fa74b483b6dfe6a83de89f37ce",
-      "bytes": 454064
+      "sha256": "ad3484ab7258a71a6cb08e20160a6f3138b805586a095e410c3254ec47dfdae7",
+      "bytes": 325494
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -114,13 +114,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "b7504a80dcdf1d14279c6fee1dc76c0d7bcbd58be7e8778f1487133f924cbee3",
-      "bytes": 350379
+      "sha256": "75f713b5f28839dd2624790380b8af4d203635c3d14fff37b313214368ba0315",
+      "bytes": 271028
     },
     {
       "id": "experiences-desktop",
       "file": "03-experiences-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-experiences-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-experiences-desktop.jpg",
       "state": "desktop",
       "page": "/pages/experiences.html",
       "feature": "experiences",
@@ -134,13 +134,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "899e62e11ec1579129913ce5ccaee788daacd1ba0fe32bef64c20206277ff583",
-      "bytes": 411311
+      "sha256": "673fafb0f14fdb235e7c05abae7dc14afe962a1e49d5a78efabb8aac1546bba4",
+      "bytes": 311875
     },
     {
       "id": "experiences-food",
       "file": "04-experiences-food.jpg",
-      "relativePath": "screenshots/run-001/04-experiences-food.jpg",
+      "relativePath": "screenshots/run-002/04-experiences-food.jpg",
       "state": "food filter",
       "page": "/pages/experiences.html",
       "feature": "category filter",
@@ -154,13 +154,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "767eed1db11c6705fbe930cb5082be2c3cb3dd5b8b73547e77f86ae40455f778",
-      "bytes": 203077
+      "sha256": "add0fda2145a52dff56168dbb7f6dc01345a7a8b1529b251dcd1a8cfe6c25635",
+      "bytes": 149937
     },
     {
       "id": "planner-desktop",
       "file": "05-planner-desktop.jpg",
-      "relativePath": "screenshots/run-001/05-planner-desktop.jpg",
+      "relativePath": "screenshots/run-002/05-planner-desktop.jpg",
       "state": "desktop",
       "page": "/pages/planner.html",
       "feature": "trip planner",
@@ -174,13 +174,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d12da0b894b31cd681daa539f656acc5ba25ccea3a36430e3ba722b2ce8523d6",
-      "bytes": 287787
+      "sha256": "c34c7a7a48e6081c53c20a88cb48c18cd3b85346cfaf11ca56ec698b5f9cba27",
+      "bytes": 227117
     },
     {
       "id": "planner-configured",
       "file": "06-planner-configured.jpg",
-      "relativePath": "screenshots/run-001/06-planner-configured.jpg",
+      "relativePath": "screenshots/run-002/06-planner-configured.jpg",
       "state": "three day full pace",
       "page": "/pages/planner.html",
       "feature": "itinerary generation",
@@ -194,13 +194,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "bc8539ab9218bfb673059512f262bd126ea6c6669595be854150a6582fb7a8fb",
-      "bytes": 266548
+      "sha256": "d9c3c9ef9afe19a26b725113a8a9df2948f0f57485726365b1194e8b68106078",
+      "bytes": 213069
     },
     {
       "id": "planner-saved",
       "file": "07-planner-saved.jpg",
-      "relativePath": "screenshots/run-001/07-planner-saved.jpg",
+      "relativePath": "screenshots/run-002/07-planner-saved.jpg",
       "state": "itinerary saved",
       "page": "/pages/planner.html",
       "feature": "save itinerary",
@@ -214,13 +214,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "1b4143d4a071d4667af335fe4feb21946950d091898a4f766f3f4ff42dd7f3af",
-      "bytes": 325706
+      "sha256": "8c18431e7ea2759e96a88cfd2bb4e06ae8cc4b7c2ddec8d38543489b0d9596bf",
+      "bytes": 252013
     },
     {
       "id": "stays-desktop",
       "file": "08-stays-desktop.jpg",
-      "relativePath": "screenshots/run-001/08-stays-desktop.jpg",
+      "relativePath": "screenshots/run-002/08-stays-desktop.jpg",
       "state": "desktop",
       "page": "/pages/stays.html",
       "feature": "stay guide",
@@ -234,13 +234,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5c065743c7edcea6c631478216dd2f8a75762b4d35712c10a71269f07f37433b",
-      "bytes": 243292
+      "sha256": "5c5882f9204281aee55cf3027e0b8dc7eaeae89ace53bc257e2e0d4601b64365",
+      "bytes": 189521
     },
     {
       "id": "notes-desktop",
       "file": "09-notes-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-notes-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-notes-desktop.jpg",
       "state": "desktop",
       "page": "/pages/notes.html",
       "feature": "travel notes",
@@ -254,13 +254,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "1cacf0688add82b43aa38541a9050f0e80415be90cf84bcf562f88acc00477ba",
-      "bytes": 158182
+      "sha256": "c3a95ee83e53bb73fef6cde8c0c19d03f9d561e7237671e4afce19bd07e94ffb",
+      "bytes": 122738
     },
     {
       "id": "article-desktop",
       "file": "10-article-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-article-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/notes/three-swims-and-a-long-lunch.html",
       "feature": "note article",
@@ -274,13 +274,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7bada225089e2d324bb61d0a30f6d0ff21b53d27173c61e4b316d4470dca8fa0",
-      "bytes": 168177
+      "sha256": "8f4e747afe8ca42e81fdfdfa80fe0f7e1a8dc329052479288aca22a51fc7a75f",
+      "bytes": 133228
     },
     {
       "id": "planner-mobile",
       "file": "11-planner-mobile.jpg",
-      "relativePath": "screenshots/run-001/11-planner-mobile.jpg",
+      "relativePath": "screenshots/run-002/11-planner-mobile.jpg",
       "state": "mobile",
       "page": "/pages/planner.html",
       "feature": "planner mobile",
@@ -294,20 +294,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "784d97d14ab59102c17be33d89d92b8cba35a4ee26ed842ee71aeefe376cf62f",
-      "bytes": 226153
+      "sha256": "759cbfb1604055ebd1e9bf77cf1bc490a9e5af4ae5be7d3b4a62819e5a46f7f1",
+      "bytes": 173475
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-17T07:42:41.781779Z",
-    "markdownSha256": "b51f0c64e2da0c6dddf1243667aaed6e781fe04bf1a201c49b62d51881661e01",
-    "pdfSha256": "ee48f3802bec167f8d6917a3ea959b66a19af2ad3467d373c735317173266082",
-    "seal": "9346bb2ac1632c26fd6bb7c39df3c09cfb0d7f9c3907576de088847dc798b8c4"
+    "runAt": "2026-12-17T11:45:59.378748Z",
+    "markdownSha256": "a78e32268fc34fb102f3b19ef137e415e22981ca9277d22ed6f6fea4b4d0bf2a",
+    "pdfSha256": "b2ae6966f00eb8d624f0abc480daf15212cbdf479be10e03b934af4edb7fdedf",
+    "seal": "eb14f2f7d09283341de39a4bd2b0e2fe583803dbdb02ace8400767ecc825fffd"
   },
   "summary": {
     "total": 11,
@@ -326,11 +326,19 @@
       "runId": "run-001",
       "date": "2026-12-17T07:42:41.781779Z",
       "summary": "Initial sealed verification package with 11 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-17T11:45:59.378748Z",
+      "summary": "Revision 2 replaces cartoon-like motifs with a professional, photography-ready visual system and recaptures 11 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "9346bb2ac1632c26fd6bb7c39df3c09cfb0d7f9c3907576de088847dc798b8c4",
+    "digest": "eb14f2f7d09283341de39a4bd2b0e2fe583803dbdb02ace8400767ecc825fffd",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }

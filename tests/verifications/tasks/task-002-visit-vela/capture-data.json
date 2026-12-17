@@ -1,7 +1,7 @@
 {
   "repo": "w0039-visit-vela",
-  "runId": "run-001",
-  "capturedAt": "2026-12-17T07:42:41.767Z",
+  "runId": "run-002",
+  "capturedAt": "2026-12-17T11:45:59.344Z",
   "routes": [
     "/",
     "/pages/experiences.html",
@@ -14,7 +14,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -32,7 +32,7 @@
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -50,7 +50,7 @@
     {
       "id": "experiences-desktop",
       "file": "03-experiences-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-experiences-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-experiences-desktop.jpg",
       "state": "desktop",
       "page": "/pages/experiences.html",
       "feature": "experiences",
@@ -68,7 +68,7 @@
     {
       "id": "experiences-food",
       "file": "04-experiences-food.jpg",
-      "relativePath": "screenshots/run-001/04-experiences-food.jpg",
+      "relativePath": "screenshots/run-002/04-experiences-food.jpg",
       "state": "food filter",
       "page": "/pages/experiences.html",
       "feature": "category filter",
@@ -86,7 +86,7 @@
     {
       "id": "planner-desktop",
       "file": "05-planner-desktop.jpg",
-      "relativePath": "screenshots/run-001/05-planner-desktop.jpg",
+      "relativePath": "screenshots/run-002/05-planner-desktop.jpg",
       "state": "desktop",
       "page": "/pages/planner.html",
       "feature": "trip planner",
@@ -104,7 +104,7 @@
     {
       "id": "planner-configured",
       "file": "06-planner-configured.jpg",
-      "relativePath": "screenshots/run-001/06-planner-configured.jpg",
+      "relativePath": "screenshots/run-002/06-planner-configured.jpg",
       "state": "three day full pace",
       "page": "/pages/planner.html",
       "feature": "itinerary generation",
@@ -122,7 +122,7 @@
     {
       "id": "planner-saved",
       "file": "07-planner-saved.jpg",
-      "relativePath": "screenshots/run-001/07-planner-saved.jpg",
+      "relativePath": "screenshots/run-002/07-planner-saved.jpg",
       "state": "itinerary saved",
       "page": "/pages/planner.html",
       "feature": "save itinerary",
@@ -140,7 +140,7 @@
     {
       "id": "stays-desktop",
       "file": "08-stays-desktop.jpg",
-      "relativePath": "screenshots/run-001/08-stays-desktop.jpg",
+      "relativePath": "screenshots/run-002/08-stays-desktop.jpg",
       "state": "desktop",
       "page": "/pages/stays.html",
       "feature": "stay guide",
@@ -158,7 +158,7 @@
     {
       "id": "notes-desktop",
       "file": "09-notes-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-notes-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-notes-desktop.jpg",
       "state": "desktop",
       "page": "/pages/notes.html",
       "feature": "travel notes",
@@ -176,7 +176,7 @@
     {
       "id": "article-desktop",
       "file": "10-article-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-article-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-article-desktop.jpg",
       "state": "desktop",
       "page": "/pages/notes/three-swims-and-a-long-lunch.html",
       "feature": "note article",
@@ -194,7 +194,7 @@
     {
       "id": "planner-mobile",
       "file": "11-planner-mobile.jpg",
-      "relativePath": "screenshots/run-001/11-planner-mobile.jpg",
+      "relativePath": "screenshots/run-002/11-planner-mobile.jpg",
       "state": "mobile",
       "page": "/pages/planner.html",
       "feature": "planner mobile",
