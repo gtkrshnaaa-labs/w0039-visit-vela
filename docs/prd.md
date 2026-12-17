@@ -5,7 +5,7 @@
 - Concept: Tourism destination site for the Vela coast with experience filters, stay guide, travel notes, and a day-by-day trip planner
 - Owner: gtkrshnaaa
 - Status: Implemented (v1)
-- Design direction: Sunlit travel poster with cobalt sea, sun yellow, coral, warm cream, Syne display type, ticket-stub cards, and full-bleed colour bands
+- Design direction: Premium destination editorial with deep sea, warm ivory, muted sand, Prata display serif, and Karla body text
 
 ## 1. Product Summary
 Visit Vela is a design stock destination tourism site. It presents thirteen bookable-style experiences filterable by category, a trip planner that builds a day-by-day itinerary from trip length, season, pace, and interests and saves it locally, a stay guide, and three travel notes.
@@ -24,7 +24,7 @@ Visit Vela is a design stock destination tourism site. It presents thirteen book
 Independent travellers, couples, and small groups planning a first trip to the Vela coast who want a clear plan without a package tour.
 
 ## 5. Brand and Visual Direction
-A bold destination poster system: Syne uppercase headlines, two-tone azure and sun-yellow hero, flat editorial cards with category chips, ticket-style trip summaries, and full-width colour bands. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
+A cinematic travel-editorial system with a dark split hero, flat photography-first cards, quiet planner panels, hairline dividers, soft ambient shadows, and restrained 6px controls. Neutral image framing is ready for real destination photography and replaces the layered postcards, stamp, and bright poster treatment. This repository ships a bespoke `src/styles/site.css` with no shared template stylesheet.
 
 ## 6. Routes and Information Architecture
 | Route | Purpose |

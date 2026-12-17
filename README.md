@@ -8,7 +8,7 @@ The product requirements live in [docs/prd.md](docs/prd.md). The site renders di
 
 ## Design Direction
 
-Sunlit travel poster with cobalt sea, sun yellow, coral, warm cream, Syne display type, ticket-stub cards, and full-bleed colour bands. A bold destination poster system: Syne uppercase headlines, two-tone azure and sun-yellow hero, flat editorial cards with category chips, ticket-style trip summaries, and full-width colour bands. All visual styling lives in a single bespoke `src/styles/site.css`.
+Premium destination editorial with deep sea, warm ivory, muted sand, Prata display serif, and Karla body text. A cinematic travel-editorial system with a dark split hero, flat photography-first cards, quiet planner panels, hairline dividers, soft ambient shadows, and restrained 6px controls. Neutral image framing is ready for real destination photography and replaces the layered postcards, stamp, and bright poster treatment.
 
 ## Features
 
