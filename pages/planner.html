@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <base href="../" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trip Planner | Visit Vela</title>
+    <meta name="description" content="Build a day-by-day Vela itinerary from trip length, season, pace, and interests, then save it locally." />
+    <meta name="author" content="gtkrshnaaa" />
+    <meta name="creator" content="gtkrshnaaa" />
+    <meta name="publisher" content="gtkrshnaaa" />
+    <link rel="author" href="https://github.com/gtkrshnaaa" />
+    <meta name="theme-color" content="#0b2e5c" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="src/styles/site.css" />
+  </head>
+  <body class="page-planner" data-page="planner">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true">VV</span>
+    <span class="brand-text"><span class="brand-name">Visit Vela</span><span class="brand-sub">Island trips, planned around you</span></span>
+  </a>
+  <button type="button" class="nav-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
+  <nav class="site-nav" id="site-nav" aria-label="Primary"><a class="nav-link" href="pages/experiences.html">Experiences</a><a class="nav-link is-active" href="pages/planner.html" aria-current="page">Trip Planner</a><a class="nav-link" href="pages/stays.html">Stays</a><a class="nav-link" href="pages/notes.html">Travel Notes</a></nav>
+  <div class="header-cta"><a class="header-action" href="pages/planner.html">Plan your trip</a></div>
+</header>
+    <main id="main-content" class="page-main" tabindex="-1">
+  <header class="vv-page-head">
+    <p class="vv-label">Trip planner / Shaped in two minutes</p>
+    <h1>Give us your days. <em>We fill them with Vela.</em></h1>
+    <p>Choose how long you have, when you are coming, and what you love. The itinerary updates live and can be saved to this device.</p>
+  </header>
+  <section class="planner-layout" aria-labelledby="planner-builder-title">
+    <h2 id="planner-builder-title" class="sr-only">Trip planner controls</h2>
+    <form class="planner-form" id="planner-form" novalidate>
+      <fieldset class="planner-block">
+        <legend><span>01</span> How long are you staying?</legend>
+        <div class="length-options"><label class="length-option"><input type="radio" name="length" value="3" /><span><strong>3 days</strong><em>A long weekend</em></span></label><label class="length-option"><input type="radio" name="length" value="5" checked /><span><strong>5 days</strong><em>The classic Vela week</em></span></label><label class="length-option"><input type="radio" name="length" value="7" /><span><strong>7 days</strong><em>A full slow week</em></span></label></div>
+      </fieldset>
+      <fieldset class="planner-block">
+        <legend><span>02</span> When are you coming?</legend>
+        <div class="select-wrap"><label class="sr-only" for="trip-season">Travel season</label><select id="trip-season" name="season"><option value="Late spring (May to June)">Late spring (May to June)</option><option value="High summer (July to August)">High summer (July to August)</option><option value="Early autumn (September to October)">Early autumn (September to October)</option><option value="Quiet winter (November to March)">Quiet winter (November to March)</option></select></div>
+      </fieldset>
+      <fieldset class="planner-block">
+        <legend><span>03</span> What pace suits you?</legend>
+        <div class="pace-options"><label class="pace-option"><input type="radio" name="pace" value="easy" /><span><strong>Easy</strong><em>Two blocks a day, long lunches</em></span></label><label class="pace-option"><input type="radio" name="pace" value="balanced" checked /><span><strong>Balanced</strong><em>Three blocks a day, one free afternoon</em></span></label><label class="pace-option"><input type="radio" name="pace" value="full" /><span><strong>Full</strong><em>Four blocks a day, see everything</em></span></label></div>
+      </fieldset>
+      <fieldset class="planner-block">
+        <legend><span>04</span> What do you love?</legend>
+        <p class="planner-hint" id="interest-hint">Choose one or more. We prioritise matching experiences first.</p>
+        <div class="interest-grid"><label class="interest-option"><input type="checkbox" name="interest" value="Beach and swim" /><span>Beach and swim</span></label><label class="interest-option"><input type="checkbox" name="interest" value="Food and markets" /><span>Food and markets</span></label><label class="interest-option"><input type="checkbox" name="interest" value="History and culture" /><span>History and culture</span></label><label class="interest-option"><input type="checkbox" name="interest" value="Hiking and viewpoints" /><span>Hiking and viewpoints</span></label><label class="interest-option"><input type="checkbox" name="interest" value="Nightlife" /><span>Nightlife</span></label><label class="interest-option"><input type="checkbox" name="interest" value="Slow mornings" /><span>Slow mornings</span></label></div>
+      </fieldset>
+      <fieldset class="planner-block">
+        <legend><span>05</span> Whose trip is it?</legend>
+        <div class="form-row"><div class="planner-field"><label for="trip-name">Traveller name</label><input id="trip-name" name="name" type="text" autocomplete="name" required /></div><div class="planner-field"><label for="trip-email">Email</label><input id="trip-email" name="email" type="email" autocomplete="email" required /></div></div>
+      </fieldset>
+    </form>
+    <aside class="trip-ticket" aria-label="Trip summary">
+      <p class="vv-label vv-label--sun">Your Vela trip pass</p>
+      <h2 id="ticket-title">5 days in Vela</h2>
+      <p class="ticket-sub" id="ticket-sub">Balanced pace / Early autumn</p>
+      <dl class="ticket-list">
+        <div><dt>Interests</dt><dd id="ticket-interests">None selected yet</dd></div>
+        <div><dt>Blocks planned</dt><dd id="ticket-blocks">13 stops</dd></div>
+        <div><dt>Shape</dt><dd id="ticket-shape">Arrival swim, slow finish</dd></div>
+      </dl>
+      <button type="submit" form="planner-form" class="btn btn--sun btn--full">Save my itinerary</button>
+      <p class="form-status" id="trip-status" role="status" aria-live="polite">Nothing is booked or charged. We save the plan on this device.</p>
+    </aside>
+  </section>
+  <section class="itinerary-section" aria-labelledby="itinerary-title">
+    <div class="vv-head"><div><p class="vv-label">Your days</p><h2 id="itinerary-title">The shape of your trip.</h2></div><p class="itinerary-note" id="itinerary-note">Balanced pace: three blocks a day with room to breathe.</p></div>
+    <div class="itinerary-days" id="itinerary-days"></div>
+  </section>
+  <section class="trip-result" id="trip-result" hidden aria-labelledby="trip-result-title"></section>
+</main>
+    <footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand-block">
+      <p class="footer-wordmark">Visit Vela</p>
+      <p class="footer-note">The official visitor guide to the Vela coast: coves, old town lanes, vineyard lunches, and a trip planner that shapes your days around what you love.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer"><a href="pages/experiences.html">Experiences</a><a href="pages/planner.html">Trip Planner</a><a href="pages/stays.html">Stays</a><a href="pages/notes.html">Travel Notes</a></nav>
+  </div>
+  <div class="footer-meta">
+    <p>&copy; 2026 Visit Vela</p>
+    <p>Site by <a href="https://github.com/gtkrshnaaa" target="_blank" rel="noopener noreferrer">gtkrshnaaa</a></p>
+  </div>
+</footer>
+    <div id="site-toast" class="site-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+    <script src="src/main.js" defer></script>
+  </body>
+</html>
