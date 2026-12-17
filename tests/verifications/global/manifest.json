@@ -2,16 +2,16 @@
   "schema": "verification-global-manifest/v2",
   "status": "verified",
   "score": 100,
-  "updated_at": "2026-12-17T11:46:01.966753Z",
+  "updated_at": "2026-12-17T12:11:20.744114Z",
   "project": "Visit Vela",
   "packages": [
     {
       "id": "task-002-visit-vela",
       "path": "tasks/task-002-visit-vela",
-      "revision": 2,
+      "revision": 3,
       "score": 100,
       "evidence": "11/11",
-      "seal": "eb14f2f7d09283341de39a4bd2b0e2fe583803dbdb02ace8400767ecc825fffd"
+      "seal": "e4bed071184f7e1d7e9e9211e4283dbb13381d605c8c390c6f0a6b76da2d2854"
     }
   ],
   "totals": {
@@ -22,5 +22,5 @@
     "tests_total": 10,
     "accessibility_violations": 0
   },
-  "seal": "0d3df239c7c84714b6a23f02ef7e33dd0621095e6194dd97168ff8575a8d1857"
+  "seal": "df212abb5d15fc51b18d0e2d7b7667677cf64251aa8d114874cd6ea9bf9006c1"
 }

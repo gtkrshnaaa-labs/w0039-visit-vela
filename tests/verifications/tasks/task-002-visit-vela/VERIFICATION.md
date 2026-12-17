@@ -2,11 +2,11 @@
 
 - Status: **VERIFIED**
 - Package score: **100/100**
-- Revision: 2
-- Generated: 2026-12-17T11:45:59.378748Z
+- Revision: 3
+- Generated: 2026-12-17T12:11:18.964194Z
 - Project: Visit Vela
 - Target: http://127.0.0.1:4348/
-- Git commit: `6658be3932422d44e64240b7630c05f639ee5111`
+- Git commit: `45e614f89d29d86b613122b7a84cf58580127c90`
 - Audit scope: task `task-002`
 - Browser: chromium at 1440x900 and 390x844
 - Vision review: automated capture plus AI contact-sheet inspection
@@ -60,23 +60,23 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 
 | State | Page | Feature | Required | Status | Score | Goal | Intent | Evidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-002/01-home-desktop.jpg) |
-| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-002/02-home-mobile.jpg) |
-| experiences-desktop | `/pages/experiences.html` | experiences | yes | passed | 100/100 | PASS | PASS | [experiences-desktop](screenshots/run-002/03-experiences-desktop.jpg) |
-| experiences-food | `/pages/experiences.html` | category filter | yes | passed | 100/100 | PASS | PASS | [experiences-food](screenshots/run-002/04-experiences-food.jpg) |
-| planner-desktop | `/pages/planner.html` | trip planner | yes | passed | 100/100 | PASS | PASS | [planner-desktop](screenshots/run-002/05-planner-desktop.jpg) |
-| planner-configured | `/pages/planner.html` | itinerary generation | yes | passed | 100/100 | PASS | PASS | [planner-configured](screenshots/run-002/06-planner-configured.jpg) |
-| planner-saved | `/pages/planner.html` | save itinerary | yes | passed | 100/100 | PASS | PASS | [planner-saved](screenshots/run-002/07-planner-saved.jpg) |
-| stays-desktop | `/pages/stays.html` | stay guide | yes | passed | 100/100 | PASS | PASS | [stays-desktop](screenshots/run-002/08-stays-desktop.jpg) |
-| notes-desktop | `/pages/notes.html` | travel notes | yes | passed | 100/100 | PASS | PASS | [notes-desktop](screenshots/run-002/09-notes-desktop.jpg) |
-| article-desktop | `/pages/notes/three-swims-and-a-long-lunch.html` | note article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-002/10-article-desktop.jpg) |
-| planner-mobile | `/pages/planner.html` | planner mobile | yes | passed | 100/100 | PASS | PASS | [planner-mobile](screenshots/run-002/11-planner-mobile.jpg) |
+| home-desktop | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-desktop](screenshots/run-003/01-home-desktop.jpg) |
+| home-mobile | `/` | home | yes | passed | 100/100 | PASS | PASS | [home-mobile](screenshots/run-003/02-home-mobile.jpg) |
+| experiences-desktop | `/pages/experiences.html` | experiences | yes | passed | 100/100 | PASS | PASS | [experiences-desktop](screenshots/run-003/03-experiences-desktop.jpg) |
+| experiences-food | `/pages/experiences.html` | category filter | yes | passed | 100/100 | PASS | PASS | [experiences-food](screenshots/run-003/04-experiences-food.jpg) |
+| planner-desktop | `/pages/planner.html` | trip planner | yes | passed | 100/100 | PASS | PASS | [planner-desktop](screenshots/run-003/05-planner-desktop.jpg) |
+| planner-configured | `/pages/planner.html` | itinerary generation | yes | passed | 100/100 | PASS | PASS | [planner-configured](screenshots/run-003/06-planner-configured.jpg) |
+| planner-saved | `/pages/planner.html` | save itinerary | yes | passed | 100/100 | PASS | PASS | [planner-saved](screenshots/run-003/07-planner-saved.jpg) |
+| stays-desktop | `/pages/stays.html` | stay guide | yes | passed | 100/100 | PASS | PASS | [stays-desktop](screenshots/run-003/08-stays-desktop.jpg) |
+| notes-desktop | `/pages/notes.html` | travel notes | yes | passed | 100/100 | PASS | PASS | [notes-desktop](screenshots/run-003/09-notes-desktop.jpg) |
+| article-desktop | `/pages/notes/three-swims-and-a-long-lunch.html` | note article | yes | passed | 100/100 | PASS | PASS | [article-desktop](screenshots/run-003/10-article-desktop.jpg) |
+| planner-mobile | `/pages/planner.html` | planner mobile | yes | passed | 100/100 | PASS | PASS | [planner-mobile](screenshots/run-003/11-planner-mobile.jpg) |
 
 ## Screenshot Evidence
 
 ### home-desktop
 
-![home-desktop](screenshots/run-002/01-home-desktop.jpg)
+![home-desktop](screenshots/run-003/01-home-desktop.jpg)
 
 - Page: `/`
 - Feature: home
@@ -88,13 +88,13 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/01-home-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/01-home-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### home-mobile
 
-![home-mobile](screenshots/run-002/02-home-mobile.jpg)
+![home-mobile](screenshots/run-003/02-home-mobile.jpg)
 
 - Page: `/`
 - Feature: home
@@ -106,13 +106,13 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/02-home-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/02-home-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### experiences-desktop
 
-![experiences-desktop](screenshots/run-002/03-experiences-desktop.jpg)
+![experiences-desktop](screenshots/run-003/03-experiences-desktop.jpg)
 
 - Page: `/pages/experiences.html`
 - Feature: experiences
@@ -124,13 +124,13 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/03-experiences-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/03-experiences-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### experiences-food
 
-![experiences-food](screenshots/run-002/04-experiences-food.jpg)
+![experiences-food](screenshots/run-003/04-experiences-food.jpg)
 
 - Page: `/pages/experiences.html`
 - Feature: category filter
@@ -142,13 +142,13 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/04-experiences-food.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/04-experiences-food.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### planner-desktop
 
-![planner-desktop](screenshots/run-002/05-planner-desktop.jpg)
+![planner-desktop](screenshots/run-003/05-planner-desktop.jpg)
 
 - Page: `/pages/planner.html`
 - Feature: trip planner
@@ -160,13 +160,13 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/05-planner-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/05-planner-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### planner-configured
 
-![planner-configured](screenshots/run-002/06-planner-configured.jpg)
+![planner-configured](screenshots/run-003/06-planner-configured.jpg)
 
 - Page: `/pages/planner.html`
 - Feature: itinerary generation
@@ -178,13 +178,13 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/06-planner-configured.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/06-planner-configured.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### planner-saved
 
-![planner-saved](screenshots/run-002/07-planner-saved.jpg)
+![planner-saved](screenshots/run-003/07-planner-saved.jpg)
 
 - Page: `/pages/planner.html`
 - Feature: save itinerary
@@ -196,13 +196,13 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/07-planner-saved.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/07-planner-saved.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### stays-desktop
 
-![stays-desktop](screenshots/run-002/08-stays-desktop.jpg)
+![stays-desktop](screenshots/run-003/08-stays-desktop.jpg)
 
 - Page: `/pages/stays.html`
 - Feature: stay guide
@@ -214,13 +214,13 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/08-stays-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/08-stays-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### notes-desktop
 
-![notes-desktop](screenshots/run-002/09-notes-desktop.jpg)
+![notes-desktop](screenshots/run-003/09-notes-desktop.jpg)
 
 - Page: `/pages/notes.html`
 - Feature: travel notes
@@ -232,13 +232,13 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/09-notes-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/09-notes-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### article-desktop
 
-![article-desktop](screenshots/run-002/10-article-desktop.jpg)
+![article-desktop](screenshots/run-003/10-article-desktop.jpg)
 
 - Page: `/pages/notes/three-swims-and-a-long-lunch.html`
 - Feature: note article
@@ -250,13 +250,13 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/10-article-desktop.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/10-article-desktop.jpg`
+- Revision captured: 3
 - Issues: none
 
 ### planner-mobile
 
-![planner-mobile](screenshots/run-002/11-planner-mobile.jpg)
+![planner-mobile](screenshots/run-003/11-planner-mobile.jpg)
 
 - Page: `/pages/planner.html`
 - Feature: planner mobile
@@ -268,8 +268,8 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Matches intent: YES
 - Score: 100/100
 - Review verdict: pass
-- Screenshot path: `screenshots/run-002/11-planner-mobile.jpg`
-- Revision captured: 2
+- Screenshot path: `screenshots/run-003/11-planner-mobile.jpg`
+- Revision captured: 3
 - Issues: none
 
 
@@ -278,7 +278,8 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 - Revision 1 passed the initial implementation audit at 100/100.
 - Revision 2 audited the shipped visual system against real-world sector expectations, removed cartoon-like motifs, and rebuilt typography, palette, component geometry, and photo-ready framing for credible production use.
 - The audit findings and revised art direction are documented in `docs/design-audit.md`.
-- Automated Playwright and axe checks pass with zero violations; all revision 2 screenshots were reviewed at 100/100.
+- Revision 3 aligns the header, footer, full-bleed bands, and all section content containers to one shared horizontal content grid at desktop and mobile widths, verified across home and inner pages at 1440px and 390px.
+- Automated Playwright and axe checks pass with zero violations; all revision 3 screenshots were reviewed at 100/100.
 
 ## Blocked and Untested Items
 
@@ -294,7 +295,8 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 ## Existing Evidence Audit
 
 - Revision 1 was verified at 100/100 under `screenshots/run-001` and is preserved.
-- Revision 2 seals fresh evidence under `screenshots/run-002` at 100/100.
+- Revision 2 was verified at 100/100 under `screenshots/run-002` and is preserved.
+- Revision 3 seals fresh evidence under `screenshots/run-003` at 100/100.
 
 ## Revision History
 
@@ -302,6 +304,7 @@ Complete Tourism destination site for the Vela coast with experience filters, st
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | verified | 100/100 | run-001 | 11 | 2026-12-17T07:42:41.781779Z |
 | 2 | verified | 100/100 | run-002 | 11 | 2026-12-17T11:45:59.378748Z |
+| 3 | verified | 100/100 | run-003 | 11 | 2026-12-17T12:11:18.964194Z |
 
 ## Verification Seal
 

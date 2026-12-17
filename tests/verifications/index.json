@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Visit Vela",
-  "updated_at": "2026-12-17T11:46:01.966753Z",
+  "updated_at": "2026-12-17T12:11:20.744114Z",
   "packages": [
     {
       "id": "task-002-visit-vela",
       "path": "tasks/task-002-visit-vela",
       "status": "verified",
-      "revision": 2,
+      "revision": 3,
       "score": 100,
-      "seal": "eb14f2f7d09283341de39a4bd2b0e2fe583803dbdb02ace8400767ecc825fffd"
+      "seal": "e4bed071184f7e1d7e9e9211e4283dbb13381d605c8c390c6f0a6b76da2d2854"
     }
   ]
 }
